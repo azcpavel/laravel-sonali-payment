@@ -98,7 +98,9 @@ class SonaliPaymentController extends Controller
 
 	public function checkout(CreateRequestDto $createRequestDto){
 		// Guzzle HTTP client
-		$client = new Client();
+		$client = new Client([
+			'timeout' => config('sonali-payment-config.connection-timeout'),
+		]);
 
 		// Prepare headers
 		$headers = [
@@ -177,7 +179,9 @@ class SonaliPaymentController extends Controller
 			];
 		}
 		// Guzzle HTTP client
-		$client = new Client();
+		$client = new Client([
+			'timeout' => config('sonali-payment-config.connection-timeout'),
+		]);
 
 		// Prepare headers
 		$headers = [
@@ -236,7 +240,9 @@ class SonaliPaymentController extends Controller
 			];
 		}
 		// Guzzle HTTP client
-		$client = new Client();
+		$client = new Client([
+			'timeout' => config('sonali-payment-config.connection-timeout'),
+		]);
 
 		// Prepare headers
 		$headers = [

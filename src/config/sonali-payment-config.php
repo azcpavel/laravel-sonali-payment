@@ -10,4 +10,5 @@
         'test-mode-token' => env('SONALI_PAYMENT_TEST_TOKEN',''),
         'pord-mode-url' => env('SONALI_PAYMENT_PORD_URL',''),
         'pord-mode-token' => env('SONALI_PAYMENT_PORD_TOKEN',''),
+        'connection-timeout' => env('SONALI_CONNECTION_TIMEOUT',5),
     ];
