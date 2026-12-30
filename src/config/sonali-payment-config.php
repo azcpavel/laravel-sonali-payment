@@ -11,4 +11,5 @@
         'pord-mode-url' => env('SONALI_PAYMENT_PORD_URL',''),
         'pord-mode-token' => env('SONALI_PAYMENT_PORD_TOKEN',''),
         'connection-timeout' => env('SONALI_CONNECTION_TIMEOUT',5),
+        'disable-checkout' => env('SONALI_DISABLE_CHECKOUT',false),
     ];

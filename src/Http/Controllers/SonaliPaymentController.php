@@ -97,6 +97,12 @@ class SonaliPaymentController extends Controller
 	}
 
 	public function checkout(CreateRequestDto $createRequestDto){
+		if(config('sonali-payment-config.disable-checkout')){
+			return (object) [
+				'Status' => 400,
+				'Message' => 'Payment Disabled!'
+			];
+		}
 		// Guzzle HTTP client
 		$client = new Client([
 			'timeout' => config('sonali-payment-config.connection-timeout'),
